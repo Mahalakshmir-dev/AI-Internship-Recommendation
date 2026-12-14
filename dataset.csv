@@ -1,0 +1,12 @@
+
+internship_id,company,role,skills,qualification,location,duration,stipend,domain
+1,TCS,Python Developer Intern,"Python, SQL, Pandas, NumPy",B.Tech,Remote,2 Months,5000,Data Science
+2,Infosys,Web Developer Intern,"HTML, CSS, JavaScript, React",B.Tech,Remote,3 Months,Unpaid,Web Development
+3,Accenture,Data Analyst Intern,"Python, SQL, Excel, Power BI",B.Tech,Chennai,2 Months,8000,Data Analytics
+4,Wipro,Machine Learning Intern,"Python, Machine Learning, Scikit-learn, Pandas",B.Tech,Remote,3 Months,6000,Artificial Intelligence
+5,HCL,Frontend Developer Intern,"HTML, CSS, JavaScript, React",B.Tech,Bangalore,2 Months,5000,Web Development
+6,Cognizant,Python AI Intern,"Python, AI, Machine Learning, NumPy",B.Tech,Remote,3 Months,7000,Artificial Intelligence
+7,Zoho,Backend Developer Intern,"Python, SQL, Django, API",B.Tech,Chennai,2 Months,6000,Software Development
+8,IBM,Data Science Intern,"Python, Pandas, NumPy, Machine Learning",B.Tech,Remote,3 Months,10000,Data Science
+9,Tech Mahindra,Java Developer Intern,"Java, OOP, SQL, Spring Boot",B.Tech,Chennai,2 Months,5000,Software Development
+10,Capgemini,Full Stack Developer Intern,"HTML, CSS, JavaScript, Node.js, MongoDB",B.Tech,Remote,3 Months,7000,Web Development
